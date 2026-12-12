@@ -1,0 +1,787 @@
+1
+00:00:00,333 --> 00:00:03,023
+November fourteenth, two thousand four.
+
+2
+00:00:03,023 --> 00:00:11,163
+A hundred miles off San Diego, four Navy aviators look down at the Pacific and see something that should not be there.
+
+3
+00:00:11,163 --> 00:00:17,233
+A smooth white shape, like a giant Tic Tac, with no wings, hovering over churning water.
+
+4
+00:00:17,699 --> 00:00:24,292
+For days, a warship's radar had been tracking strange contacts in this same patch of sky.
+
+5
+00:00:24,292 --> 00:00:28,588
+That afternoon, an infrared camera would film one of them.
+
+6
+00:00:28,588 --> 00:00:31,700
+Radar, eyes and a camera, all on one case.
+
+7
+00:00:32,166 --> 00:00:38,733
+For three thousand years, every mystery in the sky reached us as a story told by a witness.
+
+8
+00:00:38,733 --> 00:00:41,114
+Ancient chroniclers had no radar.
+
+9
+00:00:41,114 --> 00:00:44,866
+At Nimitz, for once, the machines were watching too.
+
+10
+00:00:45,333 --> 00:00:49,930
+So tonight we follow the evidence down the chain, link by link.
+
+11
+00:00:49,930 --> 00:00:50,368
+Radar.
+
+12
+00:00:50,368 --> 00:00:50,733
+Eyes.
+
+13
+00:00:50,733 --> 00:00:51,243
+Camera.
+
+14
+00:00:51,243 --> 00:00:51,608
+Math.
+
+15
+00:00:51,608 --> 00:00:53,213
+And the missing tapes.
+
+16
+00:00:53,213 --> 00:00:57,592
+Each link moves our meter, from sensor glitch to real craft.
+
+17
+00:00:57,592 --> 00:01:00,000
+The full scorecard is at the end.
+
+18
+00:01:04,466 --> 00:01:05,954
+Link one: the radar.
+
+19
+00:01:05,954 --> 00:01:15,254
+The ship is the USS Princeton, a guided missile cruiser escorting the carrier Nimitz during training off Southern California.
+
+20
+00:01:15,254 --> 00:01:17,933
+It carries the advanced SPY-1 radar.
+
+21
+00:01:18,400 --> 00:01:23,314
+The strike group was in pre-deployment training for the Persian Gulf.
+
+22
+00:01:23,314 --> 00:01:30,366
+Around November tenth, radar operator Kevin Day began seeing odd contacts near San Clemente Island.
+
+23
+00:01:30,833 --> 00:01:37,755
+Groups of objects at about twenty-eight thousand feet, drifting south at around a hundred knots.
+
+24
+00:01:37,755 --> 00:01:40,712
+Accounts differ on how many and how fast.
+
+25
+00:01:40,712 --> 00:01:42,082
+Too high for birds.
+
+26
+00:01:42,082 --> 00:01:43,380
+Too slow for jets.
+
+27
+00:01:43,380 --> 00:01:44,966
+And on no flight plan.
+
+28
+00:01:45,433 --> 00:01:55,866
+According to the crew's later accounts, some contacts first appeared extremely high, around eighty thousand feet, and then dropped toward the ocean in seconds.
+
+29
+00:01:56,333 --> 00:01:58,912
+The crew suspected the radar itself.
+
+30
+00:01:58,912 --> 00:02:00,346
+Ghost tracks happen.
+
+31
+00:02:00,346 --> 00:02:05,218
+So, by their account, they took the system down and recalibrated it.
+
+32
+00:02:05,218 --> 00:02:06,866
+The contacts came back.
+
+33
+00:02:07,333 --> 00:02:11,198
+This is the strongest argument against a simple glitch.
+
+34
+00:02:11,198 --> 00:02:12,463
+One radar can lie.
+
+35
+00:02:12,463 --> 00:02:20,966
+But crew members say other sensors picked up contacts too, including the fighter's own radar before the camera locked on.
+
+36
+00:02:21,433 --> 00:02:22,947
+But notice the problem.
+
+37
+00:02:22,947 --> 00:02:29,137
+Almost everything we know about these tracks comes from what operators remembered years later.
+
+38
+00:02:29,137 --> 00:02:32,166
+The raw radar data has never been made public.
+
+39
+00:02:32,633 --> 00:02:34,086
+Reading for link one.
+
+40
+00:02:34,086 --> 00:02:38,654
+Something was probably on the scopes, and crews took it seriously.
+
+41
+00:02:38,654 --> 00:02:41,699
+What it was, the radar alone cannot tell us.
+
+42
+00:02:42,166 --> 00:02:43,533
+Link two: the eyes.
+
+43
+00:02:43,533 --> 00:02:53,099
+On November fourteenth, two F/A-18F Super Hornets are pulled off a training exercise and sent toward one of the Princeton's contacts.
+
+44
+00:02:53,566 --> 00:02:59,857
+In the lead jet, Commander David Fravor, commanding officer of the Black Aces squadron.
+
+45
+00:02:59,857 --> 00:03:02,749
+In the second, Lieutenant Alex Dietrich.
+
+46
+00:03:02,749 --> 00:03:06,436
+Each jet has a weapons systems officer in the back.
+
+47
+00:03:06,436 --> 00:03:08,099
+Four trained observers.
+
+48
+00:03:08,566 --> 00:03:11,989
+The controller says they are merging with the target.
+
+49
+00:03:11,989 --> 00:03:20,966
+They look down and see a patch of churning white water, roughly the size of an airliner's body, as if something lay just under the surface.
+
+50
+00:03:21,433 --> 00:03:25,064
+Above it, a white object, about forty feet long.
+
+51
+00:03:25,064 --> 00:03:25,594
+Smooth.
+
+52
+00:03:25,594 --> 00:03:28,015
+No wings, no rotors, no exhaust.
+
+53
+00:03:28,015 --> 00:03:32,933
+It moves back and forth over the water, with no predictable path.
+
+54
+00:03:33,400 --> 00:03:36,333
+Fravor spirals down to get a closer look.
+
+55
+00:03:36,333 --> 00:03:39,767
+He says the object rises and mirrors his circle.
+
+56
+00:03:39,767 --> 00:03:43,631
+When he cuts across to intercept, it accelerates away.
+
+57
+00:03:43,631 --> 00:03:47,566
+In his words, it disappeared right in front of his jet.
+
+58
+00:03:48,033 --> 00:03:50,800
+Seconds later the Princeton calls again.
+
+59
+00:03:50,800 --> 00:03:57,718
+A contact has appeared at the pilots' secret meeting point, their CAP point, about sixty miles away.
+
+60
+00:03:57,718 --> 00:03:59,033
+The jets head home.
+
+61
+00:03:59,500 --> 00:04:01,500
+Now the inconvenient detail.
+
+62
+00:04:01,500 --> 00:04:05,785
+Fravor describes watching the object for about five minutes.
+
+63
+00:04:05,785 --> 00:04:11,285
+Dietrich has said she was visual for roughly ten seconds of hard maneuvering.
+
+64
+00:04:11,285 --> 00:04:14,000
+Same event, two very different clocks.
+
+65
+00:04:14,466 --> 00:04:16,757
+Dietrich is careful about memory.
+
+66
+00:04:16,757 --> 00:04:19,187
+She wrote her account within hours.
+
+67
+00:04:19,187 --> 00:04:22,866
+And she says she is not qualified to say what it was.
+
+68
+00:04:23,333 --> 00:04:25,104
+Fravor is less cautious.
+
+69
+00:04:25,104 --> 00:04:34,699
+Testifying to Congress under oath in twenty twenty-three, he said the technology they faced was far superior to anything they had.
+
+70
+00:04:35,166 --> 00:04:36,678
+Reading for link two.
+
+71
+00:04:36,678 --> 00:04:41,646
+The eyes give us the most vivid evidence, and the hardest to measure.
+
+72
+00:04:41,646 --> 00:04:44,238
+Four aviators saw something strange.
+
+73
+00:04:44,238 --> 00:04:47,766
+Nobody could measure its distance, size or speed.
+
+74
+00:04:48,233 --> 00:04:49,907
+Link three: the camera.
+
+75
+00:04:49,907 --> 00:04:53,109
+About an hour later, a second wave launches.
+
+76
+00:04:53,109 --> 00:05:03,300
+In one jet, Lieutenant Commander Chad Underwood operates an ATFLIR pod, an infrared targeting camera built to lock on to targets miles away.
+
+77
+00:05:03,766 --> 00:05:07,896
+He finds a contact on radar and slews the camera onto it.
+
+78
+00:05:07,896 --> 00:05:11,301
+On the screen: a small, featureless white oval.
+
+79
+00:05:11,301 --> 00:05:13,764
+Underwood is the one who named it.
+
+80
+00:05:13,764 --> 00:05:16,299
+It looked, he said, like a Tic Tac.
+
+81
+00:05:16,766 --> 00:05:19,259
+But he never saw it with his own eyes.
+
+82
+00:05:19,259 --> 00:05:20,570
+It was too far away.
+
+83
+00:05:20,570 --> 00:05:26,933
+He concentrated on keeping the tape running, so the intelligence team on the ship could study it.
+
+84
+00:05:27,399 --> 00:05:30,396
+That tape became the clip known as FLIR1.
+
+85
+00:05:30,396 --> 00:05:34,562
+Its audio did not survive on the copy that left the ship.
+
+86
+00:05:34,562 --> 00:05:39,166
+A version was already circulating online by two thousand seven.
+
+87
+00:05:39,633 --> 00:05:43,641
+The New York Times published it in December twenty seventeen.
+
+88
+00:05:43,641 --> 00:05:51,133
+Two years later the Navy confirmed it was genuine, and in April twenty twenty the Pentagon officially released it.
+
+89
+00:05:51,600 --> 00:05:53,978
+The famous moment comes at the end.
+
+90
+00:05:53,978 --> 00:05:59,143
+The object seems to dart off to the left, faster than the camera can follow.
+
+91
+00:05:59,143 --> 00:06:02,133
+For many viewers, that is the craft leaving.
+
+92
+00:06:02,600 --> 00:06:06,066
+Analyst Mick West reads those seconds differently.
+
+93
+00:06:06,066 --> 00:06:13,000
+Just before the dart, the camera changes its field of view and zoom, and the tracker loses its lock.
+
+94
+00:06:13,466 --> 00:06:20,035
+Once the lock is gone, the camera stops following, and a slow drift can look like a sudden jump.
+
+95
+00:06:20,035 --> 00:06:23,866
+To West, the clip is consistent with a distant aircraft.
+
+96
+00:06:24,333 --> 00:06:25,863
+Underwood pushes back.
+
+97
+00:06:25,863 --> 00:06:32,124
+His jet was flying straight and level, he says, so his maneuvering did not cause the jump.
+
+98
+00:06:32,124 --> 00:06:37,133
+But he also admits he cannot confirm that the object really accelerated.
+
+99
+00:06:37,600 --> 00:06:39,311
+Then there is the heat.
+
+100
+00:06:39,311 --> 00:06:41,172
+No visible exhaust plume.
+
+101
+00:06:41,172 --> 00:06:43,032
+Believers say: no engine.
+
+102
+00:06:43,032 --> 00:06:50,399
+Skeptics say: at long range, a jet's hot engines can blur into exactly this kind of shapeless glow.
+
+103
+00:06:50,866 --> 00:06:52,562
+Reading for link three.
+
+104
+00:06:52,562 --> 00:06:57,651
+The video is genuine Navy footage, and officially still unidentified.
+
+105
+00:06:57,651 --> 00:07:00,821
+But it shows a blob at an unknown distance.
+
+106
+00:07:00,821 --> 00:07:04,066
+On its own, it proves nothing extraordinary.
+
+107
+00:07:04,533 --> 00:07:05,883
+Link four: the math.
+
+108
+00:07:05,883 --> 00:07:09,797
+If the witnesses are right, how hard did this object move?
+
+109
+00:07:09,797 --> 00:07:18,300
+In twenty nineteen, physicist Kevin Knuth and two colleagues tried to put numbers on it, in the peer reviewed journal Entropy.
+
+110
+00:07:18,766 --> 00:07:29,199
+They started from Kevin Day's account of a contact dropping from twenty-eight thousand feet to about fifty feet above the sea in seventy-eight hundredths of a second.
+
+111
+00:07:29,666 --> 00:07:35,366
+Their most probable estimate: more than five thousand g, reaching around Mach sixty.
+
+112
+00:07:35,833 --> 00:07:43,313
+They estimated the power needed at more than ten times the entire nuclear output of the United States.
+
+113
+00:07:43,313 --> 00:07:47,199
+Yet no one reported a sonic boom, or a flash of heat.
+
+114
+00:07:47,666 --> 00:07:50,174
+There is a second, older analysis.
+
+115
+00:07:50,174 --> 00:07:56,738
+In twenty ten, a contractor working for the Defense Intelligence Agency studied the case.
+
+116
+00:07:56,738 --> 00:08:03,966
+In October twenty twenty-six, the Pentagon included that report in its official UFO file releases.
+
+117
+00:08:04,433 --> 00:08:10,397
+Its engineers tried a range of assumed times for a fall from sixty thousand feet.
+
+118
+00:08:10,397 --> 00:08:14,299
+Five seconds gives about Mach ten and seventy-five g.
+
+119
+00:08:14,299 --> 00:08:16,803
+Longer falls give smaller numbers.
+
+120
+00:08:16,803 --> 00:08:20,999
+And the report admits it had relatively little hard data.
+
+121
+00:08:21,466 --> 00:08:22,687
+Here is the catch.
+
+122
+00:08:22,687 --> 00:08:25,468
+The math is only as strong as its inputs.
+
+123
+00:08:25,468 --> 00:08:31,166
+Change seventy-eight hundredths of a second to ten seconds, and the miracle shrinks.
+
+124
+00:08:31,633 --> 00:08:35,757
+To its credit, Knuth's own paper spells out the options.
+
+125
+00:08:35,757 --> 00:08:44,299
+These observations are either fabricated, seriously in error, or show technology far beyond anything known on Earth.
+
+126
+00:08:44,766 --> 00:08:46,401
+Reading for link four.
+
+127
+00:08:46,401 --> 00:08:50,192
+Impressive arithmetic, built on remembered numbers.
+
+128
+00:08:50,192 --> 00:08:52,273
+It does not decide the case.
+
+129
+00:08:52,273 --> 00:08:55,766
+It shows how much rides on data we do not have.
+
+130
+00:08:56,233 --> 00:08:58,275
+Link five: the missing tapes.
+
+131
+00:08:58,275 --> 00:09:02,008
+If the radar data existed, why not simply release it?
+
+132
+00:09:02,008 --> 00:09:05,600
+Here the case turns into a mystery about paperwork.
+
+133
+00:09:06,066 --> 00:09:15,548
+Several crew members later said that people arrived after the encounter and collected recordings, from the Hawkeye and from the radar.
+
+134
+00:09:15,548 --> 00:09:19,369
+Fravor himself told Congress that no tapes were taken.
+
+135
+00:09:19,369 --> 00:09:22,200
+These are testimonies, still unverified.
+
+136
+00:09:22,666 --> 00:09:32,833
+In twenty twenty-five, Tim Phillips, a former acting head of the Pentagon's UFO office AARO, gave his account of what happened next in interviews.
+
+137
+00:09:33,299 --> 00:09:41,733
+Third Fleet ordered the radar tapes preserved, he said, and they were sent to a Navy lab in Dahlgren, Virginia, for analysis.
+
+138
+00:09:41,733 --> 00:09:44,566
+Two physical searches could not find them.
+
+139
+00:09:45,033 --> 00:09:49,914
+Even the ships' operational journals for that period could not be found.
+
+140
+00:09:49,914 --> 00:09:55,066
+Phillips said he was not sure if that was intentional, or just incompetence.
+
+141
+00:09:55,533 --> 00:09:57,377
+And the mysterious visitors?
+
+142
+00:09:57,377 --> 00:10:05,939
+Phillips said AARO traced them to DARPA personnel working with the Navy on a new surveillance system, some wearing dark jumpsuits.
+
+143
+00:10:05,939 --> 00:10:09,166
+AARO could not find the flight log to confirm it.
+
+144
+00:10:09,633 --> 00:10:14,883
+AARO's first director, Sean Kirkpatrick, put it bluntly in twenty twenty-four.
+
+145
+00:10:14,883 --> 00:10:16,027
+There is no data.
+
+146
+00:10:16,027 --> 00:10:20,199
+Not enough information, he said, to ever come to a conclusion.
+
+147
+00:10:20,666 --> 00:10:22,161
+Reading for link five.
+
+148
+00:10:22,161 --> 00:10:25,761
+The best evidence in this case may have existed once.
+
+149
+00:10:25,761 --> 00:10:26,916
+Today it is gone.
+
+150
+00:10:26,916 --> 00:10:31,399
+And without it, every number we heard tonight is a reconstruction.
+
+151
+00:10:31,866 --> 00:10:32,875
+So, who did it?
+
+152
+00:10:32,875 --> 00:10:35,564
+Five explanations have been put forward.
+
+153
+00:10:35,564 --> 00:10:39,666
+Let us line them up and test each one against all five links.
+
+154
+00:10:40,133 --> 00:10:42,305
+Suspect one: a sensor glitch.
+
+155
+00:10:42,305 --> 00:10:45,526
+Radar ghosts and camera artifacts are real.
+
+156
+00:10:45,526 --> 00:10:52,566
+But a glitch does not explain four aviators seeing the same white object over disturbed water.
+
+157
+00:10:53,033 --> 00:10:55,329
+Suspect two: a distant aircraft.
+
+158
+00:10:55,329 --> 00:10:57,841
+It fits the camera clip quite well.
+
+159
+00:10:57,841 --> 00:11:04,299
+It does not fit the close encounter that Fravor and Dietrich describe, low over the ocean.
+
+160
+00:11:04,766 --> 00:11:07,597
+Suspect three: a drone or a test system.
+
+161
+00:11:07,597 --> 00:11:14,602
+Phillips believes the Princeton may have tracked a new surveillance system flying at the wave tops.
+
+162
+00:11:14,602 --> 00:11:17,361
+That could explain some radar contacts.
+
+163
+00:11:17,361 --> 00:11:20,900
+Not a forty foot white object outflying a fighter.
+
+164
+00:11:21,366 --> 00:11:25,310
+Suspect four: a secret program, American or foreign.
+
+165
+00:11:25,310 --> 00:11:31,833
+Underwood says nobody ever gave him the usual quiet briefing that a test project gets.
+
+166
+00:11:32,299 --> 00:11:40,836
+And a former AARO chief said that for some unexplained cases, he knew of no fielded system that could fly that way.
+
+167
+00:11:40,836 --> 00:11:42,766
+Not proven, not ruled out.
+
+168
+00:11:43,233 --> 00:11:45,461
+Suspect five: a non-human craft.
+
+169
+00:11:45,461 --> 00:11:50,127
+It would explain the performance claims, if those claims are right.
+
+170
+00:11:50,127 --> 00:11:58,066
+But it is the only suspect that needs every uncertain number to be exactly correct, and it left no physical trace.
+
+171
+00:11:58,533 --> 00:12:01,118
+The answer may not be one suspect.
+
+172
+00:12:01,118 --> 00:12:07,809
+The Pentagon's twenty twenty-one assessment said UAP probably lack a single explanation.
+
+173
+00:12:07,809 --> 00:12:14,500
+A drone on radar, a jet on camera, and something stranger seen by eye could all be true.
+
+174
+00:12:14,966 --> 00:12:17,896
+That is how old sky mysteries worked too.
+
+175
+00:12:17,896 --> 00:12:21,969
+A chronicler saw fire in the heavens and wrote one story.
+
+176
+00:12:21,969 --> 00:12:25,470
+Modern sensors were supposed to end that problem.
+
+177
+00:12:25,470 --> 00:12:27,399
+At Nimitz, they almost did.
+
+178
+00:12:27,866 --> 00:12:28,631
+Case closed.
+
+179
+00:12:28,631 --> 00:12:30,033
+Here is the scorecard.
+
+180
+00:12:30,500 --> 00:12:36,325
+The Princeton tracked unknown contacts for days: evidence, from several crew.
+
+181
+00:12:36,325 --> 00:12:41,318
+Four aviators saw a wingless white object: evidence, as testimony.
+
+182
+00:12:41,318 --> 00:12:44,495
+FLIR1 is authentic Navy footage: evidence.
+
+183
+00:12:44,495 --> 00:12:47,899
+The video shows impossible motion: not shown.
+
+184
+00:12:48,366 --> 00:12:54,062
+Five thousand g and Mach sixty: unverified, built on recalled numbers.
+
+185
+00:12:54,062 --> 00:12:56,748
+The original radar data: missing.
+
+186
+00:12:56,748 --> 00:12:59,433
+Proof of a non-human craft: none.
+
+187
+00:12:59,899 --> 00:13:00,742
+The verdict.
+
+188
+00:13:00,742 --> 00:13:02,146
+Not a simple glitch.
+
+189
+00:13:02,146 --> 00:13:05,374
+Too many people and too many sensors for that.
+
+190
+00:13:05,374 --> 00:13:07,480
+But not a proven craft either.
+
+191
+00:13:07,480 --> 00:13:14,499
+The Nimitz Tic Tac is a real event with missing evidence, and that is exactly why it refuses to die.
+
+192
+00:13:14,966 --> 00:13:20,963
+Our meter ends close to the middle, leaning toward a real object of unknown origin.
+
+193
+00:13:20,963 --> 00:13:26,888
+If the Princeton's tapes ever surface, this case could be settled in an afternoon.
+
+194
+00:13:26,888 --> 00:13:28,766
+Until then, it stays open.
+
+195
+00:13:29,233 --> 00:13:30,726
+That is the case file.
+
+196
+00:13:30,726 --> 00:13:33,782
+Glitch, drone, secret jet, or something else?
+
+197
+00:13:33,782 --> 00:13:38,466
+Tell us in the comments, and subscribe for the next mystery on trial.
