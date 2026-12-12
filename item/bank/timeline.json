@@ -1,0 +1,1340 @@
+{
+ "fps": 30,
+ "total": 27069,
+ "xf": 18,
+ "titleAfter": 4,
+ "shots": [
+  {
+   "id": 1,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "",
+   "ch": null,
+   "img": "ep/img/shot_01.jpg",
+   "start": 0,
+   "end": 405,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Somewhere above the clouds, a golden palace is flying. It moves wherever its master wishes. It is built like a palace in the sky, and its story is more than two thousand years old.",
+     "file": "ep/audio/s01.mp3",
+     "dur": 12.408,
+     "start": 10,
+     "end": 383
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "",
+   "ch": null,
+   "img": "ep/img/shot_02.jpg",
+   "start": 387,
+   "end": 781,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Now jump to two thousand four. Off the coast of California, a Navy jet's infrared camera locks onto a small white object that seems to move in ways no aircraft should.",
+     "file": "ep/audio/s02.mp3",
+     "dur": 12.048,
+     "start": 397,
+     "end": 759
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "",
+   "ch": null,
+   "img": "ep/img/shot_03.jpg",
+   "start": 763,
+   "end": 1202,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Plenty of people online say these are the same story. That the vimanas of ancient India are the UFOs the Pentagon is tracking today. So we opened two files and laid them side by side.",
+     "file": "ep/audio/s03.mp3",
+     "dur": 13.536,
+     "start": 773,
+     "end": 1180
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "fx": "glow",
+   "motion": "out",
+   "tag": "",
+   "ch": null,
+   "img": "ep/img/shot_04.jpg",
+   "start": 1184,
+   "end": 1738,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "File A: the ancient texts. File B: the Pentagon's own reports. Same questions for both. What is claimed, what is documented, and what survives a test. Then a scorecard, and a verdict.",
+     "file": "ep/audio/s04.mp3",
+     "dur": 13.392,
+     "start": 1194,
+     "end": 1596
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "fx": "sand",
+   "motion": "in",
+   "tag": "",
+   "ch": [
+    "FILE A \u00b7 1",
+    "The Flying Palace",
+    "RAMAYANA \u00b7 THE PUSHPAKA"
+   ],
+   "img": "ep/img/shot_05.jpg",
+   "start": 1720,
+   "end": 2081,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "File A, document one. The Ramayana, one of India's two great epics, composed in Sanskrit over centuries, beginning more than two thousand years ago.",
+     "file": "ep/audio/s05.mp3",
+     "dur": 10.944,
+     "start": 1730,
+     "end": 2059
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "L",
+   "ch": null,
+   "img": "ep/img/shot_06.jpg",
+   "start": 2063,
+   "end": 2440,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "In it, there is a vehicle called the Pushpaka, the flowery one. It belonged to Kubera, the god of wealth, until the demon king Ravana defeated him in battle and took it.",
+     "file": "ep/audio/s06.mp3",
+     "dur": 11.496,
+     "start": 2073,
+     "end": 2418
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "L",
+   "ch": null,
+   "img": "ep/img/shot_07.jpg",
+   "start": 2422,
+   "end": 2697,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The epic calls it an aerial car shining like the sun, looking like a cloud, that moves wherever its master pleases.",
+     "file": "ep/audio/s07.mp3",
+     "dur": 8.088,
+     "start": 2432,
+     "end": 2675
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "fx": "none",
+   "motion": "left",
+   "tag": "L",
+   "ch": null,
+   "img": "ep/img/shot_08.jpg",
+   "start": 2679,
+   "end": 3082,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The famous scene comes after the war. Rama, Sita and their allies board the Pushpaka in Lanka. It rises into the sky with a great sound, and Rama starts pointing down.",
+     "file": "ep/audio/s08.mp3",
+     "dur": 12.36,
+     "start": 2689,
+     "end": 3060
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "fx": "sand",
+   "motion": "in",
+   "tag": "L",
+   "ch": null,
+   "img": "ep/img/shot_09.jpg",
+   "start": 3064,
+   "end": 3528,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "There is the battlefield. There is the bridge we built across the sea. There is Kishkindha, the monkey kingdom. Rivers, hermitages, forests, all the way home to Ayodhya. It reads almost like a flight log.",
+     "file": "ep/audio/s09.mp3",
+     "dur": 14.4,
+     "start": 3074,
+     "end": 3506
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "T",
+   "ch": null,
+   "img": "ep/img/shot_10.jpg",
+   "start": 3510,
+   "end": 3902,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "For ancient astronaut fans, that is the smoking gun. A craft, a pilot, a route seen from above. How could anyone describe the view from altitude without having flown?",
+     "file": "ep/audio/s10.mp3",
+     "dur": 12.0,
+     "start": 3520,
+     "end": 3880
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_11.jpg",
+   "start": 3884,
+   "end": 4281,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But read the rest of the file. The same epic is full of flying beings. Gods ride chariots through the sky, a monkey leaps across the ocean, demons change shape at will.",
+     "file": "ep/audio/s11.mp3",
+     "dur": 12.144,
+     "start": 3894,
+     "end": 4259
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "fx": "none",
+   "motion": "out",
+   "tag": "P",
+   "ch": null,
+   "img": "ep/img/shot_12.jpg",
+   "start": 4263,
+   "end": 4769,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "There are no engines, no fuel, no instructions. Engineers who later studied the question wrote that the Pushpaka has no flying qualities, except by mantras. Document one: a magnificent legend. Not a technical record.",
+     "file": "ep/audio/s12.mp3",
+     "dur": 15.768,
+     "start": 4273,
+     "end": 4747
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "",
+   "ch": [
+    "FILE B \u00b7 1",
+    "The Navy Tapes",
+    "PENTAGON \u00b7 2004\u20132021"
+   ],
+   "img": "ep/img/shot_13.jpg",
+   "start": 4751,
+   "end": 5145,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "File B, document one. December twenty seventeen. The New York Times reveals that the Pentagon had quietly run a program studying unidentified flying objects.",
+     "file": "ep/audio/s13.mp3",
+     "dur": 12.048,
+     "start": 4761,
+     "end": 5123
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_14.jpg",
+   "start": 5127,
+   "end": 5571,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The program, called AATIP, ran from two thousand seven to two thousand twelve. And the story came with videos: grainy infrared footage from Navy jets, later nicknamed FLIR, Gimbal and Go Fast.",
+     "file": "ep/audio/s14.mp3",
+     "dur": 13.728,
+     "start": 5137,
+     "end": 5549
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "fx": "dust",
+   "motion": "left",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_15.jpg",
+   "start": 5553,
+   "end": 5962,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "In twenty twenty, the Pentagon officially released them. Pilots described objects with no visible wings or exhaust. Senators demanded answers, and a task force was set up.",
+     "file": "ep/audio/s15.mp3",
+     "dur": 12.552,
+     "start": 5563,
+     "end": 5940
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "fx": "none",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_16.jpg",
+   "start": 5944,
+   "end": 6399,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "June twenty twenty-one. The first intelligence assessment. One hundred forty-four reports from military aviators since two thousand four. Only one could be explained: a large, deflating balloon.",
+     "file": "ep/audio/s16.mp3",
+     "dur": 14.088,
+     "start": 5954,
+     "end": 6377
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_17.jpg",
+   "start": 6381,
+   "end": 6786,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "In eighteen incidents, observers reported unusual movement. Officials said there was no clear indication of anything non-terrestrial. But they could not say what the objects were.",
+     "file": "ep/audio/s17.mp3",
+     "dur": 12.408,
+     "start": 6391,
+     "end": 6764
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "T",
+   "ch": null,
+   "img": "ep/img/shot_18.jpg",
+   "start": 6768,
+   "end": 7182,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And the internet filled the gap. Alien craft. Antigravity. Some writers went further, suggesting that today's UFO reports describe the same craft as the ancient vimanas.",
+     "file": "ep/audio/s18.mp3",
+     "dur": 12.72,
+     "start": 6778,
+     "end": 7160
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "fx": "none",
+   "motion": "out",
+   "tag": "P",
+   "ch": null,
+   "img": "ep/img/shot_19.jpg",
+   "start": 7164,
+   "end": 7622,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But notice what document one actually says. Unidentified means not yet identified. It is a confession of missing data, not a discovery. Hold that thought. Both files are about to hit the same wall.",
+     "file": "ep/audio/s19.mp3",
+     "dur": 14.184,
+     "start": 7174,
+     "end": 7600
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "fx": "sand",
+   "motion": "in",
+   "tag": "",
+   "ch": [
+    "FILE A \u00b7 2",
+    "The Flight Manual",
+    "VAIMANIKA SHASTRA \u00b7 1918\u20131952"
+   ],
+   "img": "ep/img/shot_20.jpg",
+   "start": 7604,
+   "end": 8022,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "File A, document two. A text ancient astronaut books love to cite: the Vaimanika Shastra, the science of vimanas. A full manual, it claims, for building flying machines.",
+     "file": "ep/audio/s20.mp3",
+     "dur": 12.84,
+     "start": 7614,
+     "end": 8000
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_21.jpg",
+   "start": 8004,
+   "end": 8538,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Here is where it comes from. Between nineteen eighteen and nineteen twenty-three, a mystic named Pandit Subbaraya Shastry dictated about three thousand verses to a scribe. He said they came to him psychically, from the ancient sage Bharadvaja.",
+     "file": "ep/audio/s21.mp3",
+     "dur": 16.728,
+     "start": 8014,
+     "end": 8516
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_22.jpg",
+   "start": 8520,
+   "end": 9061,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "In nineteen fifty-two, a Mysore scholar named G. R. Josyer announced it in a press release that, by his own account, Reuters picked up. Ancient aircraft, he claimed, carrying four hundred to five hundred passengers, some double and triple decked.",
+     "file": "ep/audio/s22.mp3",
+     "dur": 16.944,
+     "start": 8530,
+     "end": 9039
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "fx": "none",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_23.jpg",
+   "start": 9043,
+   "end": 9489,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "A Hindi edition came in nineteen fifty-nine. Josyer's English translation followed in nineteen seventy-three, with drawings of four craft: Shakuna, Sundara, Rukma and Tripura.",
+     "file": "ep/audio/s23.mp3",
+     "dur": 13.776,
+     "start": 9053,
+     "end": 9467
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_24.jpg",
+   "start": 9471,
+   "end": 9935,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But the drawings were not ancient either. They were made under Shastry's direction by T. K. Ellappa, a draughtsman at a local engineering college in Bangalore. You can spot pistons, worm gears and pumps.",
+     "file": "ep/audio/s24.mp3",
+     "dur": 14.376,
+     "start": 9481,
+     "end": 9913
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "T",
+   "ch": null,
+   "img": "ep/img/shot_25.jpg",
+   "start": 9917,
+   "end": 10256,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Ancient astronaut writers present the vimanas as proof of ancient aviation. Some claim they took off vertically and hovered like a modern helicopter.",
+     "file": "ep/audio/s25.mp3",
+     "dur": 10.224,
+     "start": 9927,
+     "end": 10234
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "fx": "none",
+   "motion": "out",
+   "tag": "D",
+   "ch": null,
+   "img": "ep/img/shot_26.jpg",
+   "start": 10238,
+   "end": 10656,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But no ancient copy of this text has ever been found. Even J. B. Hare, who put the text online, wrote that on one level it is not a hoax. You just have to believe that channelling works.",
+     "file": "ep/audio/s26.mp3",
+     "dur": 12.84,
+     "start": 10248,
+     "end": 10634
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "",
+   "ch": [
+    "FILE B \u00b7 2",
+    "The Office Opens",
+    "AARO \u00b7 2022\u20132023"
+   ],
+   "img": "ep/img/shot_27.jpg",
+   "start": 10638,
+   "end": 11104,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "File B, document two. July twenty twenty-two. The Pentagon creates a permanent office: the All-domain Anomaly Resolution Office, AARO. Its job: collect every report, and resolve what it can.",
+     "file": "ep/audio/s27.mp3",
+     "dur": 14.448,
+     "start": 10648,
+     "end": 11082
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_28.jpg",
+   "start": 11086,
+   "end": 11563,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Its first annual report counts five hundred and ten reports in total. Of three hundred sixty-six new ones, about half had ordinary explanations: balloons, drones, and clutter like birds and plastic bags.",
+     "file": "ep/audio/s28.mp3",
+     "dur": 14.832,
+     "start": 11096,
+     "end": 11541
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_29.jpg",
+   "start": 11545,
+   "end": 11920,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One hundred seventy-one stayed uncharacterized. AARO's first director, physicist Sean Kirkpatrick, said he had seen no evidence of anything extraterrestrial.",
+     "file": "ep/audio/s29.mp3",
+     "dur": 11.424,
+     "start": 11555,
+     "end": 11898
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "fx": "none",
+   "motion": "in",
+   "tag": "U",
+   "ch": null,
+   "img": "ep/img/shot_30.jpg",
+   "start": 11902,
+   "end": 12404,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "July twenty twenty-three. Former intelligence officer David Grusch tells Congress under oath that the government holds crashed craft and non-human biologics. He says he was told this by others. He shows no craft, and no body.",
+     "file": "ep/audio/s30.mp3",
+     "dur": 15.648,
+     "start": 11912,
+     "end": 12382
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_31.jpg",
+   "start": 12386,
+   "end": 12768,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "October twenty twenty-three. Two hundred ninety-one more reports. Only a very small percentage, the report says, display interesting signatures, like high-speed travel.",
+     "file": "ep/audio/s31.mp3",
+     "dur": 11.664,
+     "start": 12396,
+     "end": 12746
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "fx": "sand",
+   "motion": "in",
+   "tag": "",
+   "ch": [
+    "FILE A \u00b7 3",
+    "The Engineers' Test",
+    "IISc BANGALORE \u00b7 1974"
+   ],
+   "img": "ep/img/shot_32.jpg",
+   "start": 12750,
+   "end": 13204,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "File A, document three. Nineteen seventy-four. Researchers at the Indian Institute of Science in Bangalore decide to do what no ancient astronaut author had done. Actually test the manual.",
+     "file": "ep/audio/s32.mp3",
+     "dur": 14.064,
+     "start": 12760,
+     "end": 13182
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_33.jpg",
+   "start": 13186,
+   "end": 13638,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Five aeronautical and mechanical engineers, including H. S. Mukunda. They traced the manuscript's history, found the scribe who took the dictation, and checked every aircraft against the laws of flight.",
+     "file": "ep/audio/s33.mp3",
+     "dur": 13.992,
+     "start": 13196,
+     "end": 13616
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "fx": "none",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_34.jpg",
+   "start": 13620,
+   "end": 14020,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "First, the date. The Sanskrit was simple and modern. The study concluded the text came into existence between nineteen hundred and nineteen twenty-two. Not thousands of years ago.",
+     "file": "ep/audio/s34.mp3",
+     "dur": 12.24,
+     "start": 13630,
+     "end": 13998
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "D",
+   "ch": null,
+   "img": "ep/img/shot_35.jpg",
+   "start": 14002,
+   "end": 14404,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then the machines. The Shakuna Vimana should fly like a bird, yet the text gives the lifting job to the tail, not the wings. Its stability, they wrote, is in serious question.",
+     "file": "ep/audio/s35.mp3",
+     "dur": 12.312,
+     "start": 14012,
+     "end": 14382
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "D",
+   "ch": null,
+   "img": "ep/img/shot_36.jpg",
+   "start": 14386,
+   "end": 14899,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The Sundara Vimana sucks air in at the bottom, blows hot gas out of the top, and expects to rise. A gross violation of Newton's laws, they wrote. By their conversion, its stated speed is about eight thousand miles per hour.",
+     "file": "ep/audio/s36.mp3",
+     "dur": 16.032,
+     "start": 14396,
+     "end": 14877
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "D",
+   "ch": null,
+   "img": "ep/img/shot_37.jpg",
+   "start": 14881,
+   "end": 15278,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The Rukma Vimana: a cone a hundred feet wide, said to fly at six hundred twenty-five miles per hour, near the speed of sound. Their verdict: a decided impossibility.",
+     "file": "ep/audio/s37.mp3",
+     "dur": 12.144,
+     "start": 14891,
+     "end": 15256
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "fx": "none",
+   "motion": "in",
+   "tag": "D",
+   "ch": null,
+   "img": "ep/img/shot_38.jpg",
+   "start": 15260,
+   "end": 15778,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And the materials. One electricity generator calls for sixteen measures of donkey urine. Another vessel, elephant urine mixed with mercury. And nowhere in the entire text is there a unit of weight. For an aircraft, that is fatal.",
+     "file": "ep/audio/s38.mp3",
+     "dur": 16.2,
+     "start": 15270,
+     "end": 15756
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "fx": "glow",
+   "motion": "out",
+   "tag": "D",
+   "ch": null,
+   "img": "ep/img/shot_39.jpg",
+   "start": 15760,
+   "end": 16173,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Their conclusion is still the most quoted line in this debate. The planes are poor concoctions, rather than expressions of something real. Their propulsion would resist, rather than assist, flying.",
+     "file": "ep/audio/s39.mp3",
+     "dur": 12.696,
+     "start": 15770,
+     "end": 16151
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "fx": "sand",
+   "motion": "in",
+   "tag": "P",
+   "ch": null,
+   "img": "ep/img/shot_40.jpg",
+   "start": 16155,
+   "end": 16667,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Notice the tone, though. They did not call Shastry a fraud. They described a simple, humble man who was himself unsure the ideas would work. A Dr. Talpade of Bombay tried to build models under his guidance. None of them flew.",
+     "file": "ep/audio/s40.mp3",
+     "dur": 15.984,
+     "start": 16165,
+     "end": 16645
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "",
+   "ch": [
+    "FILE B \u00b7 3",
+    "Eighty Years of Files",
+    "AARO \u00b7 2024\u20132026"
+   ],
+   "img": "ep/img/shot_41.jpg",
+   "start": 16649,
+   "end": 17060,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "File B, document three. March twenty twenty-four. AARO publishes its historical record report, a review of official investigations from nineteen forty-five to the present.",
+     "file": "ep/audio/s41.mp3",
+     "dur": 12.624,
+     "start": 16659,
+     "end": 17038
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_42.jpg",
+   "start": 17042,
+   "end": 17515,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Its findings. No verifiable evidence that any sighting represented extraterrestrial activity. No evidence that the government or industry ever had alien technology. Nothing illegally hidden from Congress.",
+     "file": "ep/audio/s42.mp3",
+     "dur": 14.688,
+     "start": 17052,
+     "end": 17493
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "fx": "none",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_43.jpg",
+   "start": 17497,
+   "end": 18008,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It even revealed a proposed secret program, code-named Kona Blue, meant to reverse-engineer captured alien craft. Homeland Security leaders rejected it as without merit. AARO found nothing for it to reverse-engineer.",
+     "file": "ep/audio/s43.mp3",
+     "dur": 15.96,
+     "start": 17507,
+     "end": 17986
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_44.jpg",
+   "start": 17990,
+   "end": 18514,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "November twenty twenty-four. Seven hundred fifty-seven new reports. Forty-nine resolved, two hundred forty-three more recommended for closure: balloons, birds, drones, satellites, aircraft. Twenty-one merited deeper analysis.",
+     "file": "ep/audio/s44.mp3",
+     "dur": 16.392,
+     "start": 18000,
+     "end": 18492
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_45.jpg",
+   "start": 18496,
+   "end": 19074,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then the latest annual report, released in July twenty twenty-six. Three hundred nineteen new reports, one hundred fourteen resolved. And new computer modelling explained two hundred thirty-eight reported UAP as satellite flares: sunlight glinting off satellites.",
+     "file": "ep/audio/s45.mp3",
+     "dur": 18.192,
+     "start": 18506,
+     "end": 19052
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "U",
+   "ch": null,
+   "img": "ep/img/shot_46.jpg",
+   "start": 19056,
+   "end": 19479,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But it is not all solved. Navy assets off the coast of Virginia reported about one hundred airborne objects and two likely uncrewed surface vessels. AARO says it is still investigating.",
+     "file": "ep/audio/s46.mp3",
+     "dur": 13.008,
+     "start": 19066,
+     "end": 19457
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "fx": "none",
+   "motion": "out",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_47.jpg",
+   "start": 19461,
+   "end": 20033,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One hundred ninety-one cases went into what AARO calls the active archive. Not alien. Not solved. Just not enough data. And the report states that no evidence suggests the government or any private company has ever captured UAP-derived material.",
+     "file": "ep/audio/s47.mp3",
+     "dur": 17.976,
+     "start": 19471,
+     "end": 20011
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_48.jpg",
+   "start": 20015,
+   "end": 20469,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "In May twenty twenty-six, the Pentagon also opened a public website and began releasing UFO files in batches. Analysts said the first batch held no conclusive evidence of alien technology.",
+     "file": "ep/audio/s48.mp3",
+     "dur": 14.064,
+     "start": 20025,
+     "end": 20447
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "fx": "dust",
+   "motion": "out",
+   "tag": "P",
+   "ch": null,
+   "img": "ep/img/shot_49.jpg",
+   "start": 20451,
+   "end": 20820,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So file B is honest about one thing. There are real unknowns in our skies. Hundreds. But every case that was solved turned out to be ours, or nature's.",
+     "file": "ep/audio/s49.mp3",
+     "dur": 11.232,
+     "start": 20461,
+     "end": 20798
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "fx": "sand",
+   "motion": "in",
+   "tag": "",
+   "ch": [
+    "CROSS-EXAM",
+    "Same Story?",
+    "FILE A \u00d7 FILE B"
+   ],
+   "img": "ep/img/shot_50.jpg",
+   "start": 20802,
+   "end": 21097,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Now the real question. Are the vimanas and the UAP the same phenomenon? Put the two files together, line by line.",
+     "file": "ep/audio/s50.mp3",
+     "dur": 8.76,
+     "start": 20812,
+     "end": 21075
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "T",
+   "ch": null,
+   "img": "ep/img/shot_51.jpg",
+   "start": 21079,
+   "end": 21464,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The theory goes like this. The ancients saw flying craft and wrote them into their epics. Today the same craft show up on Navy sensors. Same visitors. Different cameras.",
+     "file": "ep/audio/s51.mp3",
+     "dur": 11.76,
+     "start": 21089,
+     "end": 21442
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "fx": "none",
+   "motion": "in",
+   "tag": "P",
+   "ch": null,
+   "img": "ep/img/shot_52.jpg",
+   "start": 21446,
+   "end": 21859,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Line one: shape. The Pushpaka is a palace, decorated with flowers and swans. In the latest Pentagon report, the most common shapes are spheres and simple lights. No palaces.",
+     "file": "ep/audio/s52.mp3",
+     "dur": 12.672,
+     "start": 21456,
+     "end": 21837
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "P",
+   "ch": null,
+   "img": "ep/img/shot_53.jpg",
+   "start": 21841,
+   "end": 22295,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Line two: how they fly. In the epic, by divine will. In the Shastra, by mercury, urine and impossible fans. In the Pentagon files, when solved, by wind, helium, propellers and sunlight.",
+     "file": "ep/audio/s53.mp3",
+     "dur": 14.064,
+     "start": 21851,
+     "end": 22273
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_54.jpg",
+   "start": 22277,
+   "end": 22718,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Line three: timing. Josyer's press release about ancient aircraft came out in nineteen fifty-two, just five years after the flying saucer craze of nineteen forty-seven swept America.",
+     "file": "ep/audio/s54.mp3",
+     "dur": 13.608,
+     "start": 22287,
+     "end": 22696
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "fx": "glow",
+   "motion": "in",
+   "tag": "P",
+   "ch": null,
+   "img": "ep/img/shot_55.jpg",
+   "start": 22700,
+   "end": 23158,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That same year, radar blips over Washington made headlines. Ancient flying machines became news exactly when modern ones filled the sky. Each era reads its own technology into old stories.",
+     "file": "ep/audio/s55.mp3",
+     "dur": 14.184,
+     "start": 22710,
+     "end": 23136
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "fx": "none",
+   "motion": "in",
+   "tag": "E",
+   "ch": null,
+   "img": "ep/img/shot_56.jpg",
+   "start": 23140,
+   "end": 23633,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And India is not alone. Greek gods drive sun chariots. The prophet Ezekiel saw wheels within wheels. Every culture imagined travel through the sky. That shows what humans dreamed. Not what humans built.",
+     "file": "ep/audio/s56.mp3",
+     "dur": 15.36,
+     "start": 23150,
+     "end": 23611
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "fx": "dust",
+   "motion": "out",
+   "tag": "P",
+   "ch": null,
+   "img": "ep/img/shot_57.jpg",
+   "start": 23615,
+   "end": 24021,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So the link between the files is not a machine. It is us. The same hunger to see something in the sky, and the same temptation to fill a gap in the data with the most exciting answer.",
+     "file": "ep/audio/s57.mp3",
+     "dur": 12.456,
+     "start": 23625,
+     "end": 23999
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "fx": "score",
+   "motion": "in",
+   "tag": "V",
+   "ch": [
+    "VERDICT",
+    "The Scorecard",
+    "FILE A VS FILE B"
+   ],
+   "img": "ep/img/shot_58.jpg",
+   "start": 24003,
+   "end": 24100,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Case closed. Here is the scorecard.",
+     "file": "ep/audio/s58.mp3",
+     "dur": 2.16,
+     "start": 24013,
+     "end": 24078
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "fx": "score",
+   "motion": "in",
+   "tag": "V",
+   "ch": null,
+   "img": "ep/img/shot_59.jpg",
+   "start": 24082,
+   "end": 24669,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Vimanas appear in ancient epics: evidence, the texts are real. The epics describe working aircraft: no evidence. The Vaimanika Shastra is ancient: debunked, it is a twentieth-century text. Its machines could fly: debunked, by engineers in nineteen seventy-four.",
+     "file": "ep/audio/s59.mp3",
+     "dur": 18.48,
+     "start": 24092,
+     "end": 24647
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "fx": "score",
+   "motion": "in",
+   "tag": "V",
+   "ch": null,
+   "img": "ep/img/shot_60.jpg",
+   "start": 24651,
+   "end": 24990,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The Pentagon tracks real unknowns: evidence. Any solved case turned out alien: none. Vimanas are today's UAP: no link found.",
+     "file": "ep/audio/s60.mp3",
+     "dur": 10.224,
+     "start": 24661,
+     "end": 24968
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "fx": "glow",
+   "motion": "out",
+   "tag": "V",
+   "ch": null,
+   "img": "ep/img/shot_61.jpg",
+   "start": 24972,
+   "end": 25516,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The verdict. File A is great literature, plus a modern myth wearing ancient clothes. The Ramayana gave the world one of its most beautiful flying machines. But it is poetry, not a blueprint. And the so-called blueprint was written in the twentieth century.",
+     "file": "ep/audio/s61.mp3",
+     "dur": 17.064,
+     "start": 24982,
+     "end": 25494
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "fx": "stars",
+   "motion": "in",
+   "tag": "V",
+   "ch": null,
+   "img": "ep/img/shot_62.jpg",
+   "start": 25498,
+   "end": 25964,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "File B is real, but it is not about aliens. It is about sensors, balloons, drones, satellites, and a stubborn pile of cases with too little data. For many of them, the honest answer is still: we do not know.",
+     "file": "ep/audio/s62.mp3",
+     "dur": 14.448,
+     "start": 25508,
+     "end": 25942
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "fx": "dust",
+   "motion": "in",
+   "tag": "V",
+   "ch": null,
+   "img": "ep/img/shot_63.jpg",
+   "start": 25946,
+   "end": 26394,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And we do not know is not the same as aliens. Not in two thousand four, and not two thousand years ago. If a UAP case is ever proven non-human, it will come with data, not with verses.",
+     "file": "ep/audio/s63.mp3",
+     "dur": 13.848,
+     "start": 25956,
+     "end": 26372
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "fx": "glow",
+   "motion": "up",
+   "tag": "V",
+   "ch": null,
+   "img": "ep/img/shot_64.jpg",
+   "start": 26376,
+   "end": 26699,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Until then, enjoy the Pushpaka for what it is. A palace that flew on imagination, over a land its poets loved, all the way home.",
+     "file": "ep/audio/s64.mp3",
+     "dur": 9.672,
+     "start": 26386,
+     "end": 26677
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "fx": "none",
+   "motion": "out",
+   "tag": "",
+   "ch": null,
+   "img": "ep/img/shot_65.jpg",
+   "start": 26681,
+   "end": 26994,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That is the case file. Which file convinced you more, A or B? Tell us in the comments, and subscribe for the next ancient mystery on trial.",
+     "file": "ep/audio/s65.mp3",
+     "dur": 9.36,
+     "start": 26691,
+     "end": 26972
+    }
+   ]
+  }
+ ]
+}
